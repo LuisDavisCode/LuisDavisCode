@@ -1,7 +1,7 @@
 ## About Me
 
 - 🤔 Passionate software development student.
-- 🎓 Graduating in System Analysis and Development at CEUNSP.
+- 🎓 Graduated in System Analysis and Development at CEUNSP.
 - 🌱 Java Backend programming student.
 - ☕ Learning more about java.
 
